@@ -1,0 +1,13 @@
+/build/
+/dist/
+*.egg-info/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.venv/
+*.py[cod]
+/rust/target/
+/lean/.lake/
+*.o
+*.a
+.DS_Store

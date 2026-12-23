@@ -1,0 +1,10 @@
+name = "opendali"
+version = "0.1.0"
+defaultTargets = ["OpenDALI", "checkVectors"]
+
+[[lean_lib]]
+name = "OpenDALI"
+
+[[lean_exe]]
+name = "checkVectors"
+root = "Main"

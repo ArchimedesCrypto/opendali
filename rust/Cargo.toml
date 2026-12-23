@@ -1,0 +1,10 @@
+[package]
+name = "opendali"
+version = "0.1.0"
+description = "Allocation-free DALI frames, Manchester codec and controller transport"
+edition = "2021"
+rust-version = "1.63"
+license = "MIT"
+repository = "https://github.com/ArchimedesCrypto/opendali"
+keywords = ["dali", "lighting", "embedded", "no-std"]
+categories = ["embedded", "no-std"]
